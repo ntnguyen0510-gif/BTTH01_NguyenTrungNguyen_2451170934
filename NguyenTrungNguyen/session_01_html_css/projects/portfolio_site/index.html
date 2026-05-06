@@ -11,6 +11,8 @@
     <link rel="stylesheet" href="css/about.css">
     <link rel="stylesheet" href="css/skills.css">
     <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/footer.css">
 </head>
 <body>
     <header class="header">
@@ -185,6 +187,43 @@
                 <img src="https://picsum.photos/800/600?random=6" alt="Large View">
             </div>
 
+        </div>
+    </div>
+</section>
+<section id="contact" class="contact-section">
+    <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-wrapper">
+            <!-- Cột 1: Thông tin liên hệ -->
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p>Feel free to reach out. I'm always open to discussing new projects.</p>
+                <div class="info-item">
+                    <span class="icon">📧</span>
+                    <span>nguyen.trung.nguyen@example.com</span>
+                </div>
+                <div class="info-item">
+                    <span class="icon">📍</span>
+                    <span>Hanoi, Vietnam</span>
+                </div>
+            </div>
+            
+            <!-- Cột 2: Form liên hệ -->
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Your full name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Your email address">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="How can I help you?"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
         </div>
     </div>
 </section>
