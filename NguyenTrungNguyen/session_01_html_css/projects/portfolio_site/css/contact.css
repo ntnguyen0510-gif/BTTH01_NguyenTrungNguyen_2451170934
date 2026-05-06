@@ -10,7 +10,7 @@
     margin-top: 50px;
 }
 
-.contact-info h3 { margin-bottom: 20px; color: var(--primary-purple); }
+.contact-info h3 { margin-bottom: 20px; color: var(--color-primary); }
 .info-item { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
 
 .form-group { margin-bottom: 1.5rem; }
@@ -28,12 +28,12 @@
 /* Hiệu ứng Validation UI (Focus) */
 .form-group input:focus, .form-group textarea:focus {
     outline: none;
-    border-color: var(--primary-purple);
+    border-color: var(--color-primary);
     box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.15);
 }
 
 .submit-btn {
-    background-color: var(--primary-purple);
+    background-color: var(--color-primary);
     color: white;
     padding: 1rem 2rem;
     border: none;
