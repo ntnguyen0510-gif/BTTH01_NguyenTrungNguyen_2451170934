@@ -24,12 +24,24 @@
 
 .skill-progress {
     height: 100%;
-    background: linear-gradient(90deg, var(--primary-purple), #a29bfe);
+    background: linear-gradient(90deg, var(--color-primary), #a29bfe);
     border-radius: 10px;
     transition: width 1s ease-out; 
 }
 
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px;
+    margin-top: 40px;
+}
 
+.skill-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+}
 @media (max-width: 768px) {
     .skills-grid {
         grid-template-columns: 1fr;
