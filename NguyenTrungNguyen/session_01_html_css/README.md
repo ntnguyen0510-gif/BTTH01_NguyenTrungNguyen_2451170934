@@ -97,7 +97,7 @@ git commit -m "[FEATURE] Did some stuff"       # không rõ ràng
 # Bài 1.1 - Header + Hero (3 commits)
 git commit -m "[SETUP] Create session folders"
 git commit -m "[FEATURE] Build header navigation"
-git commit -m "[FEATURE] Complete hero section with CTA"
+~git commit -m "[FEATURE] Complete hero section with CTA"~
 
 # Bài 1.2 - About + Skills (3 commits)
 git commit -m "[STYLE] Create about section layout"
